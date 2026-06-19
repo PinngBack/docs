@@ -1,0 +1,125 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "PingBack",
+  "theme": "luma",
+  "colors": {
+    "primary": "#7650FF"
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/PinngBack/pingback-backend"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "authentication"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/conversations",
+              "concepts/channels",
+              "concepts/team"
+            ]
+          },
+          {
+            "group": "Channels",
+            "pages": [
+              "channels/web-widget",
+              "channels/whatsapp",
+              "channels/telegram",
+              "channels/instagram",
+              "channels/email",
+              "channels/x-twitter"
+            ]
+          },
+          {
+            "group": "AI Assistant",
+            "pages": [
+              "ai/theo",
+              "ai/knowledge-base"
+            ]
+          },
+          {
+            "group": "Realtime & Webhooks",
+            "pages": [
+              "realtime/socketio",
+              "realtime/webhooks"
+            ]
+          },
+          {
+            "group": "Plans & Billing",
+            "pages": [
+              "billing/plans",
+              "billing/upgrading"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Authentication",
+            "pages": [
+              "api-reference/auth/overview",
+              "api-reference/auth/register",
+              "api-reference/auth/login",
+              "api-reference/auth/me"
+            ]
+          },
+          {
+            "group": "Conversations",
+            "pages": [
+              "api-reference/conversations/list",
+              "api-reference/conversations/create",
+              "api-reference/conversations/get",
+              "api-reference/conversations/messages",
+              "api-reference/conversations/resolve"
+            ]
+          },
+          {
+            "group": "Channels & Widget",
+            "pages": [
+              "api-reference/channels/list",
+              "api-reference/channels/create",
+              "api-reference/widget/get",
+              "api-reference/widget/create"
+            ]
+          },
+          {
+            "group": "Team",
+            "pages": [
+              "api-reference/team/members",
+              "api-reference/team/invite",
+              "api-reference/team/status"
+            ]
+          },
+          {
+            "group": "Knowledge Base",
+            "pages": [
+              "api-reference/kb/list",
+              "api-reference/kb/create"
+            ]
+          },
+          {
+            "group": "Analytics",
+            "pages": [
+              "api-reference/analytics/overview"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "projectType": "saas",
+  "projectName": "PingBack",
+  "projectDescription": "PingBack is an omnichannel customer support platform that centralizes conversations from web chat, WhatsApp, Instagram, Telegram, X (Twitter), and email into a single inbox with AI-powered assistance and real-time collaboration tools.",
+  "theme": "luma",
+  "primaryColor": "#7650FF",
+  "lightColor": null,
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "authentication"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/conversations",
+              "concepts/channels",
+              "concepts/team"
+            ]
+          },
+          {
+            "group": "Channels",
+            "pages": [
+              "channels/web-widget",
+              "channels/whatsapp",
+              "channels/telegram",
+              "channels/instagram",
+              "channels/email",
+              "channels/x-twitter"
+            ]
+          },
+          {
+            "group": "AI Assistant",
+            "pages": [
+              "ai/theo",
+              "ai/knowledge-base"
+            ]
+          },
+          {
+            "group": "Realtime & Webhooks",
+            "pages": [
+              "realtime/socketio",
+              "realtime/webhooks"
+            ]
+          },
+          {
+            "group": "Plans & Billing",
+            "pages": [
+              "billing/plans",
+              "billing/upgrading"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Authentication",
+            "pages": [
+              "api-reference/auth/overview",
+              "api-reference/auth/register",
+              "api-reference/auth/login",
+              "api-reference/auth/me"
+            ]
+          },
+          {
+            "group": "Conversations",
+            "pages": [
+              "api-reference/conversations/list",
+              "api-reference/conversations/create",
+              "api-reference/conversations/get",
+              "api-reference/conversations/messages",
+              "api-reference/conversations/resolve"
+            ]
+          },
+          {
+            "group": "Channels & Widget",
+            "pages": [
+              "api-reference/channels/list",
+              "api-reference/channels/create",
+              "api-reference/widget/get",
+              "api-reference/widget/create"
+            ]
+          },
+          {
+            "group": "Team",
+            "pages": [
+              "api-reference/team/members",
+              "api-reference/team/invite",
+              "api-reference/team/status"
+            ]
+          },
+          {
+            "group": "Knowledge Base",
+            "pages": [
+              "api-reference/kb/list",
+              "api-reference/kb/create"
+            ]
+          },
+          {
+            "group": "Analytics",
+            "pages": [
+              "api-reference/analytics/overview"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Omnichannel inbox — manage web chat, WhatsApp, Instagram, Telegram, X, and email in one place",
+    "AI assistant (Theo) — generates replies, searches the knowledge base, and hands off to human agents",
+    "Customizable web widget — embed a branded live chat widget on any website",
+    "Real-time messaging — Socket.IO-powered delivery with typing indicators and read receipts",
+    "Team collaboration — invite agents, assign conversations, and track agent availability",
+    "Knowledge base — create and search articles used by the AI assistant",
+    "Analytics dashboard — conversation volumes, resolution rates, agent performance, and channel mix",
+    "Subscription plans — Free, Mini, and Pro tiers with configurable limits on agents, channels, and messages"
+  ],
+  "publicApiSurface": [
+    "POST /api/v1/auth/register",
+    "POST /api/v1/auth/login",
+    "GET /api/v1/auth/me",
+    "POST /api/v1/auth/business/create",
+    "GET /api/v1/conversations/",
+    "POST /api/v1/conversations/",
+    "GET /api/v1/conversations/{id}",
+    "POST /api/v1/conversations/{id}/messages",
+    "PUT /api/v1/conversations/{id}/resolve",
+    "PUT /api/v1/conversations/{id}/close",
+    "PUT /api/v1/conversations/{id}/assign/{agent_id}",
+    "GET /api/v1/channels/",
+    "POST /api/v1/channels/",
+    "PATCH /api/v1/channels/{channel_id}",
+    "DELETE /api/v1/channels/{channel_id}",
+    "GET /api/v1/widget/{widget_id}",
+    "POST /api/v1/widget/create",
+    "PUT /api/v1/widget/update/{widget_id}",
+    "GET /api/v1/team/members",
+    "POST /api/v1/team/invite",
+    "PATCH /api/v1/team/status",
+    "GET /api/v1/kb/articles",
+    "POST /api/v1/kb/articles",
+    "DELETE /api/v1/kb/articles/{id}",
+    "POST /api/v1/ai/reply",
+    "GET /api/v1/analytics/overview",
+    "GET /api/v1/billing/checkout-url",
+    "POST /api/v1/billing/webhook",
+    "Socket.IO event: join_conversation",
+    "Socket.IO event: client_message",
+    "Socket.IO event: agent_message",
+    "Socket.IO event: typing",
+    "Socket.IO event: new_message (server→client)",
+    "Socket.IO event: delivered (server→client)",
+    "Socket.IO event: read (server→client)"
+  ]
+}
